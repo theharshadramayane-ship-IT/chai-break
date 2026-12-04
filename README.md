@@ -112,3 +112,19 @@ flowchart TD
     I --> J[Increment currentIndex]
     J --> K[Save to localStorage]
     K --> F
+
+
+    
+## 🗃️ Data Model
+
+Stored in `localStorage` under key `chaiBreakData`:
+
+```javascript
+{
+  members: ["Amit", "Priya", "Rahul"],
+  currentIndex: 0,
+  history: [
+    { name: "Rahul", date: "2026-12-03T18:30:00Z" },
+    { name: "Priya", date: "2026-12-04T17:45:00Z" }
+  ]
+}
