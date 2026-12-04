@@ -46,3 +46,16 @@ There is **no record**, **no fair rotation**, and **no proof**. Small problem, b
 | 👨‍👩‍👧 Families | Households with rotating tea duties |
 
 **Group size:** 2–10 members (sweet spot: 3–6)
+
+
+## 💡 The Solution
+
+**Chai Break** is a tiny web app that:
+
+1. 🧑‍🤝‍🧑 Lets you add group members
+2. 🔄 Auto-rotates whose turn it is
+3. ✅ One-tap "Done" to mark today's chai made
+4. 📜 Keeps a fair history of who made it when
+5. 💾 Saves everything in your browser (no login, no server)
+
+**Philosophy:** Zero friction. Open, tap, done.
