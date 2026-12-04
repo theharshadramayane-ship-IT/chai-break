@@ -141,3 +141,11 @@ flowchart LR
     E --> F[Log to History]
     F --> G[Rotate to Next]
     G --> D
+
+    
+## 🔁 Rotation Logic
+
+The rotation is dead simple and perfectly fair:
+
+```javascript
+const nextIndex = (currentIndex + 1) % members.length;
