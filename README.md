@@ -72,3 +72,12 @@ There is **no record**, **no fair rotation**, and **no proof**. Small problem, b
 | 5 | 🎯 Today's turn banner | Big, obvious display |
 | 6 | 💾 Local persistence | localStorage — no backend |
 | 7 | 📱 Responsive UI | Works on mobile & desktop |
+
+
+## 📖 User Stories
+
+- **As a group member**, I want to see whose turn it is today so I know if it's me.
+- **As a group member**, I want to mark when chai is made so the rotation moves forward.
+- **As a group admin**, I want to add new members so we can include everyone.
+- **As a group member**, I want to view history so I can verify fairness.
+- **As a new user**, I want to use the app without signup so it's instant.
