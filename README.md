@@ -290,3 +290,30 @@ cd chai-break
 - **Built with:** Pure HTML, CSS, JavaScript
 - **Hosted on:** GitHub Pages
 - **Icons:** Emoji (universal, free)
+
+
+## 📑 Table of Contents
+
+- [Problem](#-the-problem)
+- [Target Users](#-target-users)
+- [Solution](#-the-solution)
+- [Features](#-features-v10)
+- [User Stories](#-user-stories)
+- [Tech Stack](#️-tech-stack)
+- [Architecture](#️-architecture)
+- [Data Model](#️-data-model)
+- [User Flow](#-user-flow)
+- [Rotation Logic](#-rotation-logic)
+- [Folder Structure](#-folder-structure)
+- [Getting Started](#-getting-started)
+- [How to Use](#-how-to-use)
+- [Contributing](#-contributing)
+- [FAQ](#-faq)
+- [Roadmap](#️-roadmap)
+- [Changelog](#-changelog)
+- [Troubleshooting](#-troubleshooting)
+- [License](#-license)
+- [Credits](#-credits)
+
+![Status](https://img.shields.io/badge/status-live-brightgreen)
+![Commits](https://img.shields.io/badge/commits-25-brightgreen)
