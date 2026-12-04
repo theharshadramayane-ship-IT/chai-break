@@ -128,3 +128,16 @@ Stored in `localStorage` under key `chaiBreakData`:
     { name: "Priya", date: "2026-12-04T17:45:00Z" }
   ]
 }
+
+## 🔄 User Flow
+
+```mermaid
+flowchart LR
+    A[Open App] --> B{Members exist?}
+    B -- No --> C[Add Members]
+    C --> B
+    B -- Yes --> D[Show Today's Turn]
+    D --> E[User Clicks Done]
+    E --> F[Log to History]
+    F --> G[Rotate to Next]
+    G --> D
