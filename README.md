@@ -81,3 +81,16 @@ There is **no record**, **no fair rotation**, and **no proof**. Small problem, b
 - **As a group admin**, I want to add new members so we can include everyone.
 - **As a group member**, I want to view history so I can verify fairness.
 - **As a new user**, I want to use the app without signup so it's instant.
+
+
+## 🛠️ Tech Stack
+
+| Layer | Choice | Why |
+|---|---|---|
+| Markup | HTML5 | Universal, zero build |
+| Styling | Vanilla CSS | Small, no dependencies |
+| Logic | Vanilla JavaScript | No framework needed |
+| Storage | `localStorage` | Instant, free, private |
+| Hosting | GitHub Pages | Free forever |
+
+**No build step. No npm. No backend. Just 3 files.**
