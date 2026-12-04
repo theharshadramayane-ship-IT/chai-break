@@ -205,3 +205,26 @@ A: Technically unlimited, practically 2–10 best.
 
 **Q: Kya ye mobile pe chalega?**
 A: Haan, fully responsive.
+
+
+## 🗺️ Roadmap
+
+### v1.0 ✅ (current)
+- Member management
+- Fair rotation
+- History log
+- localStorage persistence
+
+### v1.1 🚧
+- Dark mode
+- Export history as CSV
+
+### v2.0 💡
+- Multiple groups
+- Optional cloud sync
+- PWA install support
+
+### Won't do ❌
+- User accounts (against philosophy)
+- Ads
+- Backend database
