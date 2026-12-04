@@ -94,3 +94,21 @@ There is **no record**, **no fair rotation**, and **no proof**. Small problem, b
 | Hosting | GitHub Pages | Free forever |
 
 **No build step. No npm. No backend. Just 3 files.**
+
+
+## 🏗️ Architecture
+
+```mermaid
+flowchart TD
+    A[Browser loads index.html] --> B[app.js initializes]
+    B --> C{localStorage has data?}
+    C -- No --> D[Show empty state]
+    C -- Yes --> E[Load members + history + currentIndex]
+    E --> F[Render today's turn]
+    D --> G[User adds members]
+    G --> E
+    F --> H[User clicks Done]
+    H --> I[Log to history]
+    I --> J[Increment currentIndex]
+    J --> K[Save to localStorage]
+    K --> F
