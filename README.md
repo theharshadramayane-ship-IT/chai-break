@@ -15,3 +15,22 @@ A tiny app for offices, colleges, and hostels to fairly rotate who makes chai/co
 Chai Break is a **zero-backend, zero-login** web app that tracks whose turn it is to make chai in a group. It rotates fairly, logs history, and ends the daily "aaj kaun banayega?" debate.
 
 _Commit 1/25 · Documentation-First Development_
+
+
+
+## 😤 The Problem
+
+Every office, college, or hostel group has this daily conversation:
+
+> "Aaj chai kaun banayega?"
+> "Main kal banaya tha!"
+> "Nahi, maine parso banaya tha!"
+
+There is **no record**, **no fair rotation**, and **no proof**. Small problem, but it causes daily friction and unnecessary arguments among friends and colleagues.
+
+### Pain Points
+
+- 🧠 Nobody remembers whose turn it is
+- 🗣️ Arguments over "I made it last time"
+- 📋 No history to verify claims
+- ⏰ Wasted time every single day
