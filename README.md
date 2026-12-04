@@ -186,3 +186,22 @@ Contributions welcome! Follow these steps:
 MIT License — see [LICENSE](LICENSE) for details.
 
 Free to use, modify, and share. Attribution appreciated but not required.
+
+
+
+## ❓ FAQ
+
+**Q: Data kahan save hota hai?**
+A: Aapke browser ke `localStorage` mein. Koi server nahi. Koi account nahi.
+
+**Q: Kya data doosre devices pe sync hoga?**
+A: Nahi. Ye intentionally local hai — privacy-first.
+
+**Q: Browser data clear kar diya toh?**
+A: Data chala jayega. Backup nahi hota.
+
+**Q: Kitne members add kar sakte hain?**
+A: Technically unlimited, practically 2–10 best.
+
+**Q: Kya ye mobile pe chalega?**
+A: Haan, fully responsive.
