@@ -280,3 +280,13 @@ cd chai-break
 | History empty | Abhi tak `Done` nahi dabaya |
 | Members delete nahi ho rahe | `×` button dabao + confirm karo |
 | Page blank | `F12` → Console → errors check karo |
+
+
+
+## 🙏 Credits
+
+- **Author:** Harshad Ramayane ([@theharshadramayane-ship-IT](https://github.com/theharshadramayane-ship-IT))
+- **Inspiration:** Daily office chai arguments (universal truth ☕)
+- **Built with:** Pure HTML, CSS, JavaScript
+- **Hosted on:** GitHub Pages
+- **Icons:** Emoji (universal, free)
