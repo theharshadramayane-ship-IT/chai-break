@@ -59,3 +59,16 @@ There is **no record**, **no fair rotation**, and **no proof**. Small problem, b
 5. 💾 Saves everything in your browser (no login, no server)
 
 **Philosophy:** Zero friction. Open, tap, done.
+
+
+## ✨ Features (v1.0)
+
+| # | Feature | Description |
+|---|---|---|
+| 1 | 👥 Member management | Add/remove group members |
+| 2 | 🔄 Auto rotation | Fair turn order, no repeats |
+| 3 | ✅ One-tap Done | Mark today's chai complete |
+| 4 | 📜 History log | Last 30 entries visible |
+| 5 | 🎯 Today's turn banner | Big, obvious display |
+| 6 | 💾 Local persistence | localStorage — no backend |
+| 7 | 📱 Responsive UI | Works on mobile & desktop |
