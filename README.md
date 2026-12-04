@@ -244,3 +244,16 @@ A: Haan, fully responsive.
 - Fair rotation working
 - History log working
 - localStorage persistence working
+
+
+## 🚀 Getting Started
+
+### Option 1: Use Live (recommended)
+Open the live app: `https://theharshadramayane-ship-IT.github.io/chai-break/`
+
+### Option 2: Run Locally
+
+```bash
+git clone https://github.com/theharshadramayane-ship-IT/chai-break.git
+cd chai-break
+# Just open index.html in your browser — no build step!
