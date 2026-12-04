@@ -34,3 +34,15 @@ There is **no record**, **no fair rotation**, and **no proof**. Small problem, b
 - 🗣️ Arguments over "I made it last time"
 - 📋 No history to verify claims
 - ⏰ Wasted time every single day
+
+
+## 👥 Target Users
+
+| User | Context |
+|---|---|
+| 🏢 Office teams | Small teams with shared chai/coffee breaks |
+| 🎓 College groups | Hostel mates, project groups |
+| 🏠 Hostel rooms | Roommates sharing kitchen duties |
+| 👨‍👩‍👧 Families | Households with rotating tea duties |
+
+**Group size:** 2–10 members (sweet spot: 3–6)
