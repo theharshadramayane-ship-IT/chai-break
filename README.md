@@ -268,3 +268,15 @@ cd chai-break
 4. **Check history** — kon kab banaya, list mein dekho
 5. **Remove member** — `×` button se
 6. **Reset all** — sab data clear karne ke liye
+
+
+
+## 🩺 Troubleshooting
+
+| Issue | Fix |
+|---|---|
+| Data save nahi ho raha | Browser settings → check localStorage enabled |
+| Turn change nahi ho raha | `Done ✅` button dabao — manually rotate nahi hota |
+| History empty | Abhi tak `Done` nahi dabaya |
+| Members delete nahi ho rahe | `×` button dabao + confirm karo |
+| Page blank | `F12` → Console → errors check karo |
