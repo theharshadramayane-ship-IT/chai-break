@@ -149,3 +149,11 @@ The rotation is dead simple and perfectly fair:
 
 ```javascript
 const nextIndex = (currentIndex + 1) % members.length;
+
+
+📁 Folder Structure
+chai-break/
+├── README.md ← full spec (you are here)
+├── index.html ← markup
+├── style.css ← styles
+└── app.js ← logic
