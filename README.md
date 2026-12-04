@@ -257,3 +257,14 @@ Open the live app: `https://theharshadramayane-ship-IT.github.io/chai-break/`
 git clone https://github.com/theharshadramayane-ship-IT/chai-break.git
 cd chai-break
 # Just open index.html in your browser — no build step!
+
+
+
+## 📘 How to Use
+
+1. **Add members** — form mein naam likho, Add dabao
+2. **See today's turn** — bada banner batayega kiski turn hai
+3. **Mark done** — jब chai ban jaye, `Done ✅` dabao
+4. **Check history** — kon kab banaya, list mein dekho
+5. **Remove member** — `×` button se
+6. **Reset all** — sab data clear karne ke liye
