@@ -178,3 +178,11 @@ Contributions welcome! Follow these steps:
 | `docs:` | Documentation |
 | `style:` | Formatting |
 | `refactor:` | Code restructure |
+
+
+
+## 📄 License
+
+MIT License — see [LICENSE](LICENSE) for details.
+
+Free to use, modify, and share. Attribution appreciated but not required.
