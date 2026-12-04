@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chai Break ☕ — Kiski Turn?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>☕ Chai Break</h1>
+      <p class="subtitle">Aaj ki chai kiski turn?</p>
+    </header>
+
+    <!-- Members section -->
+    <section class="card" id="members-section">
+      <h2>👥 Members</h2>
+      <form id="add-member-form">
+        <input
+          type="text"
+          id="member-input"
+          placeholder="Member ka naam"
+          maxlength="20"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+      <ul id="members-list"></ul>
+    </section>
+
+    <!-- Today's turn banner -->
+    <section class="card turn-banner" id="turn-section">
+      <h2>🎯 Aaj ki Turn</h2>
+      <p id="turn-name" class="turn-name">Koi member nahi</p>
+      <button id="done-btn" disabled>Done ✅</button>
+    </section>
+
+    <!-- History -->
+    <section class="card" id="history-section">
+      <h2>📜 History</h2>
+      <ul id="history-list"></ul>
+    </section>
+
+    <footer>
+      <button id="reset-btn" class="danger">Reset All</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
