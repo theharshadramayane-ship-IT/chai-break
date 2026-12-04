@@ -228,3 +228,19 @@ A: Haan, fully responsive.
 - User accounts (against philosophy)
 - Ads
 - Backend database
+
+
+
+## 📅 Changelog
+
+### [0.1.0] — 2026-12-04
+- Initial README
+- Project vision, problem, solution
+- Features, user stories, tech stack
+- Architecture, data model, user flow
+- Rotation logic documented
+- `index.html`, `style.css`, `app.js` complete
+- Member management working
+- Fair rotation working
+- History log working
+- localStorage persistence working
