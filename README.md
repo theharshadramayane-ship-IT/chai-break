@@ -157,3 +157,24 @@ chai-break/
 ├── index.html ← markup
 ├── style.css ← styles
 └── app.js ← logic
+
+
+## 🤝 Contributing
+
+Contributions welcome! Follow these steps:
+
+1. Fork the repo
+2. Create a branch: `git checkout -b feature/your-feature`
+3. Commit: `git commit -m "feat: add your feature"`
+4. Push: `git push origin feature/your-feature`
+5. Open a Pull Request
+
+### Commit Convention
+
+| Prefix | Use |
+|---|---|
+| `feat:` | New feature |
+| `fix:` | Bug fix |
+| `docs:` | Documentation |
+| `style:` | Formatting |
+| `refactor:` | Code restructure |
